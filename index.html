@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clean Upload: video optimizer for TikTok</title>
+<meta name="description" content="Gold Enhancer cleans, sharpens and re-encodes your videos on your own device so TikTok compresses them less. Up to 4K 120 fps. Nothing is uploaded.">
+<meta name="theme-color" content="#0b5fe0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clean Upload: video optimizer for TikTok">
+<meta property="og:description" content="Gold Enhancer cleans, sharpens and re-encodes your video on your device. Nothing is uploaded.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔷%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg1:#d9eaff;--bg2:#86bbff;--ink:#06204a;--ink2:#35568a;--gl:rgba(255,255,255,.5);--gl2:rgba(255,255,255,.2);--edge:rgba(255,255,255,.85);--sh:rgba(10,70,170,.3);--hl:.5;--b1:#1a7cff;--b2:#0b5fe0;--orb:#5ac8fa;--ring:#0b5fe0;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#04112e;--bg2:#0a3d99;--ink:#eef5ff;--ink2:#a9c3ee;--gl:rgba(255,255,255,.17);--gl2:rgba(255,255,255,.07);--edge:rgba(255,255,255,.34);--sh:rgba(0,8,45,.6);--hl:.22;--orb:#1a7cff;--ring:#8cc4ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg1:#04112e;--bg2:#0a3d99;--ink:#eef5ff;--ink2:#a9c3ee;--gl:rgba(255,255,255,.17);--gl2:rgba(255,255,255,.07);--edge:rgba(255,255,255,.34);--sh:rgba(0,8,45,.6);--hl:.22;--orb:#1a7cff;--ring:#8cc4ff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:linear-gradient(165deg,var(--bg1),var(--bg2)) fixed;color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(36px)}
+body::before{width:80vmax;height:80vmax;left:-35vmax;top:-30vmax;background:radial-gradient(circle,var(--orb),transparent 62%);opacity:.6;animation:dr 28s ease-in-out infinite alternate}
+body::after{width:70vmax;height:70vmax;right:-35vmax;bottom:-30vmax;background:radial-gradient(circle,#0a84ff,transparent 62%);opacity:.5;animation:dr 34s ease-in-out infinite alternate-reverse}
+@keyframes dr{to{transform:translate(8vmax,6vmax) scale(1.1)}}
+@media (prefers-reduced-motion:reduce){body::before,body::after{animation:none}.btn,.sw,.sw::after,.bar i{transition:none}}
+:focus-visible{outline:3px solid var(--ring);outline-offset:3px}
+main{max-width:460px;margin:0 auto;padding:20px 16px 44px;display:grid;gap:16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:700;font-size:18px;letter-spacing:-.02em}
+.chip{display:flex;align-items:center;gap:8px;max-width:62%;padding:6px 12px;border-radius:99px;font-size:13px;background:var(--gl2);border:1px solid var(--edge);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--b1);box-shadow:0 0 8px var(--b1)}
+.glass{position:relative;border-radius:30px;padding:22px;background:linear-gradient(145deg,var(--gl),var(--gl2));-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);border:1px solid var(--edge);box-shadow:inset 0 1.5px 0 var(--edge),inset 0 -1px 0 rgba(255,255,255,.14),0 24px 60px -18px var(--sh)}
+.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(120% 55% at 14% -8%,rgba(255,255,255,var(--hl)),transparent 55%)}
+h1{font-size:36px;line-height:1.04;letter-spacing:-.035em;margin:6px 0 12px;font-weight:760}
+h2{font-size:24px;letter-spacing:-.025em;margin:0 0 14px;text-align:center}
+.sub{color:var(--ink2);margin:0 0 24px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;border:0;border-radius:99px;font:inherit;font-weight:650;font-size:17px;cursor:pointer;color:#fff;background:linear-gradient(180deg,#4da6ff,var(--b1) 45%,var(--b2));box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -2px 6px rgba(0,40,120,.35),0 10px 24px -6px rgba(10,100,255,.7);transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn.ghost{margin-top:10px;min-height:48px;font-size:16px;font-weight:600;color:var(--ink);background:var(--gl2);border:1px solid var(--edge);box-shadow:inset 0 1px 0 var(--edge)}
+.fine{text-align:center;color:var(--ink2);font-size:14px;margin:14px 0 0}
+.vid{display:block;margin:0 auto 16px;width:min(100%,240px);aspect-ratio:9/16;border-radius:22px;background:#000;object-fit:contain;box-shadow:0 14px 34px -10px var(--sh)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-bottom:20px}
+.stats b{display:block;font-size:19px;letter-spacing:-.02em}
+.stats span{font-size:13px;color:var(--ink2)}
+.ctl{display:grid;gap:18px;margin-bottom:22px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:600}
+.row small{display:block;font-weight:400;color:var(--ink2);font-size:13px;line-height:1.3;margin-top:2px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;padding:3px;margin-top:8px;border-radius:15px;background:var(--gl2);border:1px solid var(--edge)}
+.seg button{border:0;background:none;color:var(--ink);font:inherit;font-weight:600;font-size:15px;padding:10px 6px;border-radius:12px;cursor:pointer}
+.seg [aria-pressed=true]{background:linear-gradient(180deg,#4da6ff,var(--b2));color:#fff;box-shadow:0 2px 8px rgba(10,90,230,.5)}
+.sw{-webkit-appearance:none;appearance:none;flex:none;width:52px;height:32px;margin:0;border-radius:99px;background:var(--gl2);border:1px solid var(--edge);position:relative;cursor:pointer;transition:background .2s}
+.sw::after{content:"";position:absolute;top:2px;left:2px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,30,90,.35);transition:transform .2s}
+.sw:checked{background:var(--b1)}.sw:checked::after{transform:translateX(20px)}
+input[type=range]{width:100%;margin:8px 0 0;accent-color:var(--b1)}
+.bar{height:12px;border-radius:99px;background:var(--gl2);border:1px solid var(--edge);overflow:hidden;margin:16px 0 12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4da6ff,var(--b2));border-radius:inherit;transition:width .25s linear}
+.pct{font-size:46px;font-weight:760;letter-spacing:-.03em;text-align:center;line-height:1}
+.note{text-align:center;color:var(--ink2);font-size:14px;margin:0}
+#msg{min-height:1.4em;text-align:center;font-size:15px;margin:0}
+.about h3{margin:0 0 8px;font-size:19px;letter-spacing:-.02em}.about p{margin:0;color:var(--ink2);font-size:15px}.about p+p{margin-top:8px}.about .btn.ghost{margin-top:16px}a.btn{text-decoration:none}.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}.duo figure{margin:0}.duo .vid{margin:0 0 8px;width:100%}.duo figcaption{text-align:center;font-size:13px;color:var(--ink2)}
+#park{position:fixed;left:0;top:0;width:2px;height:2px;overflow:hidden;opacity:.02;pointer-events:none}
+</style>
+</head>
+<body>
+<main>
+<header class="top"><div class="brand">Clean Upload</div><div class="chip"><span id="gpu">Checking GPU</span></div></header>
+
+<section class="glass" id="s-pick">
+<h1>Upload without the blur</h1>
+<p class="sub">Gold Enhancer cleans, sharpens and re-encodes your video on this device, so TikTok’s compression has more detail to work with.</p>
+<label class="btn" for="file" tabindex="0" id="pickbtn">Choose a video</label>
+<input type="file" id="file" accept="video/*" hidden>
+<p class="fine">Your video never leaves this device.</p>
+</section>
+
+<section class="glass" id="s-ready" hidden>
+<div id="slot"><video id="src" class="vid" playsinline preload="auto"></video></div>
+<div class="stats"><div><b id="m-res"></b><span>Resolution</span></div><div><b id="m-len"></b><span>Length</span></div><div><b id="m-size"></b><span>Size</span></div></div>
+<div class="ctl">
+<div><div class="row"><span>Gold Enhancer<small>Denoise, sharpen and clarity in one GPU pass.</small></span><span id="amtv">55%</span></div><input type="range" id="amt" min="0" max="100" value="55" aria-label="Gold Enhancer strength"></div>
+<div><div class="row"><span>Frame</span></div><div class="seg" role="group" aria-label="Frame" data-k="fit"><button type="button" data-v="fill" aria-pressed="true">Fill 9:16</button><button type="button" data-v="fit" aria-pressed="false">Fit, with bars</button></div></div>
+<div><div class="row"><span>Quality<small>These are the upper limits. Smaller videos and lower frame rates, like 24 or 18 fps, work on both and keep their own frame rate.</small></span></div><div class="seg" role="group" aria-label="Quality" data-k="q"><button type="button" data-v="bal" aria-pressed="true">Balanced, 1080p 60 fps</button><button type="button" data-v="max" aria-pressed="false">Max, 4K 120 fps</button></div></div>
+<label class="row"><span>Anti-banding grain<small>Fine grain keeps gradients smooth after TikTok re-encodes.</small></span><input type="checkbox" class="sw" id="grain" checked></label>
+</div>
+<button class="btn" id="go" type="button">Optimize for TikTok</button>
+<button class="btn ghost" id="swap" type="button">Choose another video</button>
+</section>
+
+<section class="glass" id="s-run" hidden>
+<div class="duo"><figure><div id="rslot"></div><figcaption>Original</figcaption></figure><figure><canvas id="cv" class="vid" width="1080" height="1920"></canvas><figcaption>Gold Enhancer</figcaption></figure></div>
+<div class="pct" id="pct">0%</div>
+<div class="bar"><i id="fill"></i></div>
+<p class="note" id="gpuline"></p>
+<p class="note">Keep this screen open while it renders.</p>
+<button class="btn ghost" id="stop" type="button">Cancel</button>
+</section>
+
+<section class="glass" id="s-done" hidden>
+<h2>Ready for TikTok</h2>
+<video id="res" class="vid" controls playsinline></video>
+<div class="stats"><div><b id="o-size"></b><span>File size</span></div><div><b id="o-res"></b><span id="o-fps">Frame</span></div><div><b id="o-rate"></b><span>Bitrate</span></div></div>
+<button class="btn" id="save" type="button">Save to phone</button>
+<button class="btn ghost" id="again" type="button">Optimize another video</button>
+</section>
+
+<p id="msg" role="status" aria-live="polite"></p>
+
+<aside class="glass about">
+<h3>About Gold Enhancer</h3>
+<p>Gold Enhancer removes compression noise, sharpens edges and adds clarity in a single pass on your GPU, then re-encodes at a high bitrate so TikTok has more detail to keep. Everything runs on your device.</p>
+<p>Made by Goldy. Follow @goldy13_ on TikTok.</p>
+<a class="btn ghost" href="https://www.tiktok.com/@goldy13_" target="_blank" rel="noopener noreferrer">View @goldy13_ on TikTok</a>
+</aside>
+</main>
+<div id="park"></div>
+
+<script>
+const $=i=>document.getElementById(i);
+const S={fit:'fill',q:'bal',amt:.55,grain:true,dl:null,on:false,cancel:false,v:$('src')};
+const PRE={bal:{w:1080,h:1920,fps:60,bps:16e6,rd:1,rb:2,sp:1.5},max:{w:2160,h:3840,fps:120,bps:60e6,rd:1,rb:1,sp:2.5}};
+const msg=t=>{$('msg').textContent=t||''};
+const show=k=>{['pick','ready','run','done'].forEach(n=>$('s-'+n).hidden=n!==k);msg('')};
+const fmt=b=>b>1e6?(b/1e6).toFixed(1)+' MB':Math.round(b/1e3)+' KB';
+const park=on=>$(on?'rslot':'slot').appendChild(S.v);
+
+let MB=null;
+import('https://cdn.jsdelivr.net/npm/mediabunny@1.61.3/+esm').then(m=>{MB=m}).catch(()=>{});
+/* Downloads capability: resolves later, or null */
+try{window.claude&&window.claude.use('downloads').then(d=>{S.dl=d}).catch(()=>{})}catch(e){}
+
+/* GPU pipeline */
+const cv=$('cv'),gl=cv.getContext('webgl',{preserveDrawingBuffer:true,antialias:false,alpha:false});
+let gpuName='your GPU',U={};
+const VS='attribute vec2 p;uniform vec2 s;varying vec2 uv;void main(){uv=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p*s,0.,1.);}';
+const FS='#ifdef GL_FRAGMENT_PRECISION_HIGH\nprecision highp float;\n#else\nprecision mediump float;\n#endif\nvarying vec2 uv;uniform sampler2D t;uniform vec2 px,r;uniform float a,g,n,sp,lv;'+
+'float h(vec2 v){return fract(sin(dot(v,vec2(12.9898,78.233)))*43758.5453);}'+
+'vec3 T(vec2 o){return texture2D(t,uv+o*px).rgb;}'+
+'void main(){vec3 c=T(vec2(0.));vec3 s=vec3(0.),b=vec3(0.);float w=0.,v=0.;'+
+'if(lv>1.5){for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++){vec3 q=T(vec2(float(i),float(j)));vec3 e=q-c;float k=1./(1.+dot(e,e)*90.);s+=q*k;w+=k;}}else{s=c;w=1.;}'+
+'float z=sp;b=(T(vec2(z,z))+T(vec2(-z,z))+T(vec2(z,-z))+T(vec2(-z,-z)))*.25;if(lv>.5)b=(b+(T(vec2(2.*z,0.))+T(vec2(-2.*z,0.))+T(vec2(0.,2.*z))+T(vec2(0.,-2.*z)))*.25)*.5;'+
+'vec3 dn=s/w;'+
+''+
+'vec3 o=dn+(dn-b)*a*1.7;float l=dot(o,vec3(.2126,.7152,.0722));o=mix(vec3(l),o,1.+a*.15);o=mix(o,o*o*(3.-2.*o),a*.25);'+
+'o+=(h(gl_FragCoord.xy+n)-.5)*g/127.5;gl_FragColor=vec4(clamp(o,0.,1.),1.);}';
+if(gl&&typeof MediaRecorder!=='undefined'){
+  const mk=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o};
+  const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))msg('The GPU shader couldn’t compile on this device.');
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  const l=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+  ['s','px','sp','lv','a','g','n'].forEach(n=>U[n]=gl.getUniformLocation(pr,n));
+  gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
+  [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(k=>gl.texParameteri(gl.TEXTURE_2D,k,gl.LINEAR));
+  [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(k=>gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE));
+  const x=gl.getExtension('WEBGL_debug_renderer_info');
+  if(x){const r=String(gl.getParameter(x.UNMASKED_RENDERER_WEBGL)||'');const m=r.match(/ANGLE \(([^)]*)\)/);gpuName=((m?m[1].split(',').map(s=>s.trim()).filter(Boolean).slice(1,2).join('')||m[1]:r).replace(/^ANGLE Metal Renderer:\s*/,'')).slice(0,40)||gpuName}
+  $('gpu').textContent='GPU ready';
+}else{
+  $('gpu').textContent='GPU unavailable';
+  $('pickbtn').style.opacity='.5';$('pickbtn').style.pointerEvents='none';
+  msg('This browser can’t render video on the GPU here. Try Chrome or Safari on a recent phone.');
+}
+function draw(k,src){
+  const v=src||S.v,sw=src?src.width:v.videoWidth,sh=src?src.height:v.videoHeight,W=cv.width,H=cv.height,a=sw/sh,c=W/H,wide=a>c,fill=S.fit==='fill';
+  const sc=wide===fill?[a/c,1]:[1,c/a];
+  gl.viewport(0,0,W,H);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,v);
+  gl.uniform2f(U.s,sc[0],sc[1]);gl.uniform2f(U.px,1/sw,1/sh);
+  const P=PRE[S.q];gl.uniform1f(U.lv,S.lv);gl.uniform1f(U.sp,P.sp);gl.uniform1f(U.a,S.amt);gl.uniform1f(U.g,S.grain?2:0);gl.uniform1f(U.n,k%97);
+  gl.drawArrays(gl.TRIANGLE_STRIP,0,4);try{if(S.rq)S.rq()}catch(e){}
+}
+
+/* Audio graph: lets the recorder hear the video without playing it aloud */
+function initAudio(){
+  if(S.ac||!S.gest)return;
+  try{const A=window.AudioContext||window.webkitAudioContext;S.ac=new A();S.dest=S.ac.createMediaStreamDestination();S.ac.createMediaElementSource(S.v).connect(S.dest)}catch(e){S.dest=null}
+}
+
+/* Load */
+function load(f){
+  if(!f.type.startsWith('video/')){msg('Choose a video file.');return}
+  initAudio();
+  S.name=f.name.replace(/\.[^.]+$/,'').replace(/[^\w\- ]+/g,'').trim().slice(0,40)||'video';
+  if(S.url)URL.revokeObjectURL(S.url);
+  S.url=URL.createObjectURL(f);S.size=f.size;S.file=f;
+  const v=S.v;park(false);
+  v.onloadedmetadata=()=>{
+    const d=Math.round(v.duration);
+    $('m-res').textContent=v.videoWidth+'×'+v.videoHeight;
+    $('m-len').textContent=Math.floor(d/60)+':'+String(d%60).padStart(2,'0');
+    $('m-size').textContent=fmt(S.size);
+    v.currentTime=Math.min(.1,v.duration/2);show('ready');
+  };
+  v.onerror=()=>{show('pick');msg('This browser can’t read that video. Try an MP4 saved with H.264.')};
+  v.src=S.url;
+}
+$('file').onchange=e=>{const f=e.target.files[0];if(f)load(f);e.target.value=''};
+$('pickbtn').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('file').click()}};
+$('swap').onclick=()=>$('file').click();
+$('again').onclick=()=>$('file').click();
+
+/* Settings */
+$('amt').oninput=e=>{S.amt=e.target.value/100;$('amtv').textContent=e.target.value+'%'};
+$('grain').onchange=e=>{S.grain=e.target.checked};
+document.querySelectorAll('.seg').forEach(g=>g.onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  S[g.dataset.k]=g.dataset.k==='bps'?+b.dataset.v:b.dataset.v;
+});
+
+/* Render */
+function legacy(){S.gest=true;initAudio();
+  const v=S.v;
+  const mime=(S.q==='max'?['video/mp4;codecs=avc1.640034,mp4a.40.2','video/mp4;codecs=hvc1,mp4a.40.2']:['video/mp4;codecs=avc1.640028,mp4a.40.2']).concat(['video/mp4','video/webm;codecs=vp9,opus','video/webm']).find(m=>MediaRecorder.isTypeSupported(m));
+  if(!mime){msg('This browser can’t save video here. Try Chrome or Safari.');return}
+  if(S.q==='max'&&gl.getParameter(gl.MAX_VIEWPORT_DIMS)[1]<3840){msg('This GPU can’t render 4K frames. Use Balanced.');return}
+  show('run');park(true);
+  $('gpuline').textContent='Rendering on '+gpuName;S.t0=0;S.lv=2;S.pf0=0;
+  $('pct').textContent='0%';$('fill').style.width='0';
+  try{S.ac&&S.ac.resume()}catch(e){}
+  const P=PRE[S.q];cv.width=P.w;cv.height=P.h;let st=cv.captureStream(0);const vt=st.getVideoTracks()[0];S.rq=vt&&vt.requestFrame?()=>vt.requestFrame():null;if(!S.rq)st=cv.captureStream(P.fps);
+  if(S.dest)S.dest.stream.getAudioTracks().forEach(t=>st.addTrack(t));
+  const rec=new MediaRecorder(st,{mimeType:mime,videoBitsPerSecond:P.bps,audioBitsPerSecond:192000});
+  const ch=[];S.on=true;S.cancel=false;
+  rec.ondataavailable=e=>{if(e.data.size)ch.push(e.data)};
+  rec.onerror=()=>{S.err='Your device’s encoder couldn’t handle that setting. Try Balanced.';S.stop()};
+  rec.onstop=()=>{
+    S.on=false;clearInterval(S.tm);S.frames=k;v.pause();park(false);
+    if(S.cancel){show('ready');v.currentTime=Math.min(.1,v.duration/2);if(S.err){msg(S.err);S.err=''}return}
+    finish(new Blob(ch,{type:mime.split(';')[0]}));
+  };
+  S.stop=()=>{S.cancel=true;if(rec.state!=='inactive')rec.stop()};
+  v.onended=()=>{if(rec.state!=='inactive')rec.stop()};
+  let k=0;S.rf=0;S.nx=()=>v.requestVideoFrameCallback?v.requestVideoFrameCallback(loop):requestAnimationFrame(loop);S.tm=setInterval(()=>{const p=v.duration?Math.min(100,v.currentTime/v.duration*100):0;$('pct').textContent=Math.floor(p)+'%';$('fill').style.width=p+'%';if(S.on&&!S.rf&&v.currentTime>.6&&k<3){S.rf=1;S.nx=()=>requestAnimationFrame(loop);S.nx()}},250);
+  const loop=(_,m)=>{
+    if(!S.on)return;
+    draw(k++);const now=performance.now();if(!S.t0){S.t0=now;S.k0=k}else if(now-S.t0>700){$('gpuline').textContent='Rendering on '+gpuName+', '+Math.round((k-S.k0)*1000/(now-S.t0))+' fps';if(m&&m.presentedFrames&&S.pf0){const pf=m.presentedFrames-S.pf0,dr=k-S.k0;if(pf>20&&dr<pf*.85&&S.lv>0)S.lv--}if(m&&m.presentedFrames)S.pf0=m.presentedFrames;S.t0=now;S.k0=k}
+    const p=v.duration?Math.min(100,v.currentTime/v.duration*100):0;
+    $('pct').textContent=Math.floor(p)+'%';$('fill').style.width=p+'%';
+    S.nx();
+  };
+  v.currentTime=0;draw(0);rec.start(1000);
+  setTimeout(()=>{if(S.on&&v.currentTime<.05){S.err='Playback is blocked in this view. Open the artifact in your browser to render.';S.stop()}},3500);v.play().then(()=>S.nx()).catch(()=>{S.err='Couldn’t start playback. Tap Optimize again.';S.stop()});
+};
+$('stop').onclick=()=>S.stop&&S.stop();
+
+/* Offline render: decode, enhance on the GPU, hardware-encode with exact frame timing */
+async function fast(){
+  if(!MB||S.noFast||!window.VideoDecoder||!window.VideoEncoder||!S.file)return false;
+  const P=PRE[S.q];let out,go=false,k=0;
+  try{
+    const inp=new MB.Input({source:new MB.BlobSource(S.file),formats:MB.ALL_FORMATS});
+    const vt=await inp.getPrimaryVideoTrack(),at=await inp.getPrimaryAudioTrack();
+    out=new MB.Output({format:new MB.Mp4OutputFormat({fastStart:'in-memory'}),target:new MB.BufferTarget()});
+    const codec=await MB.getFirstEncodableVideoCodec(out.format.getSupportedVideoCodecs(),{width:P.w,height:P.h,bitrate:P.bps});
+    if(!vt||!codec||!(await vt.canDecode()))return false;
+    if(at&&!out.format.getSupportedAudioCodecs().includes(at.codec))return false;
+    go=true;S.on=true;S.cancel=false;S.lv=2;S.rq=null;
+    S.stop=()=>{S.cancel=true;try{Promise.resolve(out.cancel()).catch(()=>{})}catch(e){}};
+    show('run');park(true);cv.width=P.w;cv.height=P.h;
+    $('pct').textContent='0%';$('fill').style.width='0';
+    const vs=new MB.CanvasSource(cv,{codec,bitrate:P.bps});
+    out.addVideoTrack(vs,{frameRate:P.fps});
+    let as=null;if(at){as=new MB.EncodedAudioPacketSource(at.codec);out.addAudioTrack(as)}
+    await out.start();
+    const dur=S.v.duration||1,t0=performance.now();let last=-1,tt=0;
+    const vp=(async()=>{
+      for await(const f of new MB.CanvasSink(vt,{poolSize:3}).canvases()){
+        if(S.cancel)break;
+        if(last>=0&&f.timestamp-last<1/P.fps-.003)continue;
+        last=f.timestamp;draw(k++,f.canvas);await vs.add(f.timestamp,f.duration);
+        const n=performance.now();
+        if(n-tt>250){tt=n;const p=Math.min(100,f.timestamp/dur*100);$('pct').textContent=Math.floor(p)+'%';$('fill').style.width=p+'%';$('gpuline').textContent='Rendering on '+gpuName+', '+Math.round(k*1000/(n-t0))+' fps'}
+      }
+    })();
+    const ap=as?(async()=>{const cfg=await at.getDecoderConfig();for await(const p of new MB.EncodedPacketSink(at).packets()){if(S.cancel)break;await as.add(p,{decoderConfig:cfg})}})():null;
+    await Promise.all([vp,ap]);
+    S.on=false;park(false);
+    if(S.cancel){try{await out.cancel()}catch(e){}show('ready');return true}
+    await out.finalize();S.frames=k;finish(new Blob([out.target.buffer],{type:'video/mp4'}));return true;
+  }catch(e){
+    if(!go)return false;
+    S.on=false;park(false);
+    if(S.cancel){show('ready');return true}
+    S.noFast=true;try{await out.cancel()}catch(_){}
+    show('ready');msg('Fast render didn’t work for this video here. Tap Optimize again to use compatibility mode.');return true;
+  }
+}
+$('go').onclick=async()=>{if(await fast())return;legacy()};
+
+/* Done */
+function finish(b){
+  S.out=b;
+  const r=$('res');if(r.src)URL.revokeObjectURL(r.src);
+  r.src=URL.createObjectURL(b);
+  const P=PRE[S.q];$('o-size').textContent=fmt(b.size);$('o-rate').textContent=(P.bps/1e6)+' Mbps';$('o-res').textContent=P.w+'×'+P.h;$('o-fps').textContent='Frame, '+(S.v.duration&&S.frames?Math.round(S.frames/S.v.duration):P.fps)+' fps';
+  show('done');
+  $('save').hidden=!S.dl&&!hosted;
+  if(!S.dl&&!hosted)msg('Saving isn’t available in this view. Open the artifact in your browser to save the video.');
+}
+const hosted=!window.claude;
+$('save').onclick=async()=>{
+  const ext=S.out.type.includes('mp4')?'mp4':'webm',name=S.name+'-tiktok.'+ext;
+  try{
+    if(S.dl){await S.dl.save({filename:name,data:S.out});msg('Saved. Pick it from your camera roll in TikTok.');return}
+    const f=new File([S.out],name,{type:S.out.type});
+    const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+    if(ios&&navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});msg('Choose Save Video to add it to your camera roll.');return}
+    const a=document.createElement('a');a.href=URL.createObjectURL(S.out);a.download=name;document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),6e4);
+    msg('Your download is starting. Find it in Downloads or your Gallery, then pick it in TikTok.');
+  }catch(e){
+    const c=e&&e.code;
+    msg(e&&e.name==='AbortError'||c==='declined'?'':c==='host_unavailable'?'This app can’t save files here. Open the site in a browser to save the video.':'Couldn’t save the file. Tap Save to phone to try again.');
+  }
+};
+</script>
+</body>
+</html>
